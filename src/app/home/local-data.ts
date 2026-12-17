@@ -1,4 +1,4 @@
-const division = {
+const division: Record<string, string[]> = {
     'New England 01': ['Connecticut', 'Maine', 'Massachusetts'],
     'New England 02': ['New Hampshire', 'Rhode Island', 'Vermont'],
     'Mid-Atlantic': ['New Jersey', 'New York', 'Pennsylvania'],
@@ -13,13 +13,12 @@ const division = {
     'East South Central 01': ['Alabama', 'Kentucky'],
     'East South Central 02': ['Mississippi', 'Tennessee'],
     'West South Central': ['Arkansas', 'Louisiana', 'Oklahoma', 'Texas'],
-    // tslint:disable-next-line:object-literal-key-quotes
     'Mountain': ['Arizona', 'Colorado', 'Idaho', 'Montana', 'Nevada', 'New Mexico', 'Utah', 'Wyoming'],
     'Pacific 01': ['Alaska', 'California'],
     'Pacific 02': ['Hawaii', 'Oregon', 'Washington']
 };
 
-const localData: any[] = [];
+const localData: { field: string; region: string }[] = [];
 const keys = Object.keys(division);
 for (const key of keys) {
     division[key].map((e) => {

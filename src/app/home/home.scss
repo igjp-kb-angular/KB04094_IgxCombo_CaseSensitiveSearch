@@ -1,0 +1,8 @@
+@use '@infragistics/igniteui-angular/theming' as *;
+
+.header-class,
+.footer-class {
+  text-align: center;
+  font-style: italic;
+  font-weight: bold;
+}
